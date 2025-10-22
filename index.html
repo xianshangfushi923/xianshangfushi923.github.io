@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站 - 前端开发者</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">我的作品集</div>
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>你好，我是<span class="highlight">前端开发者</span></h1>
+            <p>专注于创建优秀的Web体验</p>
+            <button class="cta-button">查看我的作品</button>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>关于我</h2>
+        <div class="about-content">
+            <img src="images/Profile-picture.jpg" alt="头像" class="avatar">
+            <div class="about-text">
+                <h3>技能</h3>
+                <ul>
+                    <li>HTML5 & CSS3</li>
+                    <li>JavaScript ES6+</li>
+                    <li>响应式设计</li>
+                    <li>版本控制 Git</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>我的项目</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>任务管理应用</h3>
+                <p>基于JavaScript的本地存储任务管理器</p>
+                <div class="tech-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <h3>响应式博客</h3>
+                <p>适配多设备的个人博客网站</p>
+                <div class="tech-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Flexbox</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>联系我:3211768524@qq.com</p>
+        <p>&copy; 2025 我的个人网站. 保留所有权利.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
